@@ -1,0 +1,10 @@
+question_id,question,response_id,response_text
+1,What is data science?,A,"Data science is the study of data. It helps people understand information."
+1,What is data science?,B,"Data science is an interdisciplinary field that uses statistics, programming, and domain knowledge to extract insights from structured and unstructured data."
+1,What is data science?,C,"Data science is when computers learn from data and always make predictions without human involvement."
+2,Why is regular exercise important?,A,"Exercise helps improve physical health, supports mental well-being, and reduces the risk of several diseases."
+2,Why is regular exercise important?,B,"Exercise is good because it makes you tired and helps pass time."
+2,Why is regular exercise important?,C,"Regular exercise improves strength, heart health, mood, and long-term overall wellness when done consistently."
+3,What is machine learning?,A,"Machine learning is a branch of artificial intelligence that enables systems to learn patterns from data and make predictions or decisions without being explicitly programmed for every task."
+3,What is machine learning?,B,"Machine learning means robots become smarter than humans."
+3,What is machine learning?,C,"Machine learning is about training algorithms on data so they can identify patterns, classify information, or predict outcomes."
