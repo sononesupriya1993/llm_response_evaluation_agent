@@ -179,6 +179,6 @@ streamlit run app/streamlit_app.py
 ## 👩‍💻 Author
 
 **Supriya Sonone** 
-Data Scientist | AI & Analytics Enthusiast  
+Data Analyst | AI & Analytics Enthusiast  
 Oslo, Norway
 ```
